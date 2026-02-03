@@ -26,9 +26,9 @@ export default function Hero() {
               <p className="text-base sm:text-lg md:text-lg text-gray-200 mb-6">
                 I am a Computer Science Engineering student at VIT Chennai with a strong interest in software development and modern web technologies. I enjoy building responsive web applications and solving problems through clean, efficient code. Currently, I am focused on strengthening my fundamentals and creating real-world projects to grow as a software engineer.</p>
               <div className="flex items-center space-x-4 mb-6">
-                <a href="#"><img src={github} className="w-11 h-11" /></a>
-                <a href="#"><img src={linkedin} className="w-11 h-11" /></a>
-                <a href="#"><img src={instagram} className="w-11 h-11" /></a>
+                <a href="https://github.com/SivakumaranPuhazendhi"><img src={github} className="w-11 h-11" /></a>
+                <a href="https://www.linkedin.com/in/sivakumaran-puhazendhi/"><img src={linkedin} className="w-11 h-11" /></a>
+                <a href="https://www.instagram.com/_.ya_.itz_.siva_/?next=%2F&hl=en"><img src={instagram} className="w-11 h-11" /></a>
               </div>
               <a href="/Sivakumaran_Puhazendhi_CV.pdf" download>
                 <button className="inline-flex text-white border-2 py-2 px-6 hover:bg-[#801b9c] hover:shadow-[0_0_40px_rgba(128,0,128,0.7)] rounded-full text-lg">
@@ -41,5 +41,6 @@ export default function Hero() {
             </figure>
         </main>
         </div>
+        
   )
 }
